@@ -924,6 +924,8 @@ image_zoom_pan=Görüntülerin yakınlaştırılmasına ve kaydırılmasına izi
 image_zoom_pan_help=Dokunmatik ekranda dokunma hareketleriyle görüntüleri yakınlaştırmaya ve kaydırmaya izin verin
 video_stream_buffering=Video akışı arabelleğe alma (ms cinsinden)
 video_stream_buffering_help=Video akışı oynatımı başlatılmadan önce ağ ara belleğe almanın milisaniye cinsinden süresi. Yalnızca ExoPlayer için.<br><i>Bu değişikliğin uygulanması için yeniden yükleme gereklidir.</i>
+vlc_settings=VLC oynatıcı seçenekleri
+vlc_settings_help=VLC video oynatıcı için noktalı virgülle ayrılmış ek seçenekler (ör. --avcodec-hw=none;--no-video-title-show). Yalnızca ne yaptığınızı biliyorsanız değiştirin.<br><i>Bu değişikliğin uygulanması için yeniden yükleme gereklidir.</i>
 request_microphone_permission=Mikrofon izni iste
 request_microphone_permission_help=Mikrofon/ses kayıt izni yalnızca mikrofon erişimi isteyen web sayfalarının görüntülenmesi için gereklidir.
 watchdog_service_enabled=Gözlemci hizmetini etkinleştir
@@ -1032,7 +1034,26 @@ snmp_agent_community_help=SNMP için güvenlik community dizgesi.<br><i>Bu deği
 screen_power_off=Ekranı kapat
 screen_power=Ekran gücü
 not_supported_on_this_device=Bu cihazda desteklenmiyor
-screen_power_off_not_available=Ekranı kapatma özelliği bu cihazda mevcut olmayabilir. Daha fazla bilgi için Ayarlar menüsünden <a href="/screen_control">Ekran gücü</a>’nü kontrol edin.
+screen_power_off_not_available=Ekranı kapatma özelliği bu cihazda mevcut olmayabilir. Daha fazla bilgi için Ayarlar menüsünden <a href="/screen_power">Ekran gücü</a>’nü kontrol edin.
 remote_control=Uzaktan kumanda
 screenshot=Ekran görüntüsü
 control_panel=Control Panel
+connect_to_cloud=Buluta bağlan
+cloud_server_url=Sunucu adresi
+cloud_pairing_help=Bulut sunucusunun adresini girin ve eşleştirmeyi başlatın. Bir kod ve bir QR kodu gösterilecek, ardından QR kodunu tarayarak veya kodu girerek bu oynatıcıyı bulutta onaylayın.
+cloud_pairing_start=Eşleştirmeyi başlat
+cloud_pairing_scan=QR kodunu telefonunuzla tarayın veya aşağıdaki adresi açıp kodu girin
+cloud_pairing_code=Eşleştirme kodu
+cloud_pairing_valid_until=Geçerlilik
+cloud_pairing_waiting=Bulutta onay bekleniyor...
+cloud_pairing_show_on_screen=Ekranda göster
+cloud_pairing_cancel=Eşleştirmeyi iptal et
+cloud_pairing_success=Oynatıcı bulutla eşleştirildi, uygulama yeniden başlatılıyor
+cloud_pairing_expired=Eşleştirme kodunun süresi doldu veya reddedildi, lütfen eşleştirmeyi yeniden başlatın
+cloud_pairing_error=Eşleştirme başlatılamıyor
+cloud_already_connected=Bu oynatıcı zaten bir bulut sunucusuna bağlı, yeniden eşleştirme bağlantıyı değiştirecek
+cloud_connected=Bağlı
+cloud_pairing_state=Bulut eşleştirme
+cloud_pairing_state_pending=Onay bekleniyor
+cloud_pairing_state_paired=Eşleştirildi
+cloud_pairing_state_expired=Süresi doldu

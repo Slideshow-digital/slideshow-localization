@@ -924,6 +924,8 @@ image_zoom_pan=Povoliť priblíženie a posúvanie obrázkov
 image_zoom_pan_help=Povoliť približovanie a posúvanie obrázkov pomocou dotykových gest na dotykovej obrazovke
 video_stream_buffering=Prednačítavanie video streamu (v ms)
 video_stream_buffering_help=Dĺžka prednačítania cez sieť (bufferingu) v milisekundách, pred tým ako sa začne prehrávať video stream. Len pre ExoPlayer.<br><i>Reštart aplikácie je vyžadovaný pre aplikovanie tohto nastavenia.</i>
+vlc_settings=Možnosti prehrávača VLC
+vlc_settings_help=Dodatočné možnosti pre video prehrávač VLC, oddelené bodkočiarkou (napr. --avcodec-hw=none;--no-video-title-show). Meňte iba ak viete, čo robíte.<br><i>Reštart aplikácie je vyžadovaný pre aplikovanie tohto nastavenia.</i>
 request_microphone_permission=Vyžiadať prístup k mikrofónu
 request_microphone_permission_help=Prístup k mikrofónu / nahrávaniu zvuku je potrebný len pri zobrazovaní webových stránok, ktoré vyžadujú prístup k mikrofónu.
 watchdog_service_enabled=Povoliť službu watchdog
@@ -1032,7 +1034,26 @@ snmp_agent_community_help=Bezpečnostný community reťazec pre SNMP.<br><i>Na a
 screen_power_off=Vypnutá obrazovka
 screen_power=Napájanie obrazovky
 not_supported_on_this_device=Nepodporované na tomto zariadení
-screen_power_off_not_available=Vypnutie obrazovky nemusí byť na tomto zariadení dostupné. Skontrolujte menu Nastavenia - <a href="/screen_control">Napájanie obrazovky</a> pre viac informácií.
+screen_power_off_not_available=Vypnutie obrazovky nemusí byť na tomto zariadení dostupné. Skontrolujte menu Nastavenia - <a href="/screen_power">Napájanie obrazovky</a> pre viac informácií.
 remote_control=Diaľkové ovládanie
 screenshot=Snímka obrazovky
 control_panel=Ovládací panel
+connect_to_cloud=Pripojiť ku cloudu
+cloud_server_url=Adresa servera
+cloud_pairing_help=Zadajte adresu cloudového servera a spustite párovanie. Zobrazí sa kód a QR kód, potom potvrďte tento prehrávač v cloude naskenovaním QR kódu alebo zadaním kódu.
+cloud_pairing_start=Spustiť párovanie
+cloud_pairing_scan=Naskenujte QR kód telefónom alebo otvorte adresu nižšie a zadajte kód
+cloud_pairing_code=Párovací kód
+cloud_pairing_valid_until=Platný do
+cloud_pairing_waiting=Čaká sa na potvrdenie v cloude...
+cloud_pairing_show_on_screen=Zobraziť na obrazovke
+cloud_pairing_cancel=Zrušiť párovanie
+cloud_pairing_success=Prehrávač bol spárovaný s cloudom, aplikácia sa reštartuje
+cloud_pairing_expired=Párovací kód vypršal alebo bol odmietnutý, spustite párovanie znova
+cloud_pairing_error=Párovanie nie je možné spustiť
+cloud_already_connected=Tento prehrávač je už pripojený ku cloudovému serveru, nové párovanie nahradí pripojenie
+cloud_connected=Pripojený
+cloud_pairing_state=Párovanie s cloudom
+cloud_pairing_state_pending=Čaká sa na potvrdenie
+cloud_pairing_state_paired=Spárované
+cloud_pairing_state_expired=Vypršané

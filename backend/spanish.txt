@@ -924,6 +924,8 @@ image_zoom_pan=Permitir zoom y panorámica de imágenes
 image_zoom_pan_help=Permitir hacer zoom y desplazar imágenes con gestos táctiles en la pantalla táctil
 video_stream_buffering=Almacenamiento en búfer de transmisión de vídeo (en ms)
 video_stream_buffering_help=Duración del almacenamiento en búfer de la red en milisegundos antes de que se inicie la reproducción de la transmisión de video. Solo para ExoPlayer.<br><i>Es necesario recargar para aplicar este cambio.</i>
+vlc_settings=Opciones del reproductor VLC
+vlc_settings_help=Opciones adicionales para el reproductor de vídeo VLC, separadas por punto y coma (p. ej. --avcodec-hw=none;--no-video-title-show). Cámbielo solo si sabe lo que está haciendo.<br><i>Es necesario recargar para aplicar este cambio.</i>
 request_microphone_permission=Solicitar permiso de micrófono
 request_microphone_permission_help=El permiso de grabación de audio/micrófono es necesario solo para mostrar páginas web que solicitan acceso al micrófono.
 watchdog_service_enabled=Habilitar el servicio de vigilancia
@@ -1032,7 +1034,26 @@ snmp_agent_community_help=Cadena de comunidad de seguridad para SNMP.<br><i>Es n
 screen_power_off=Apagar pantalla
 screen_power=Energía de pantalla
 not_supported_on_this_device=No compatible con este dispositivo
-screen_power_off_not_available=Apagar pantalla puede no estar disponible en este dispositivo. Consulte el menú Configuración - <a href="/screen_control">Energía de pantalla</a> para más detalles.
+screen_power_off_not_available=Apagar pantalla puede no estar disponible en este dispositivo. Consulte el menú Configuración - <a href="/screen_power">Energía de pantalla</a> para más detalles.
 remote_control=Control remoto
 screenshot=Captura de pantalla
 control_panel=Control Panel
+connect_to_cloud=Conectar a la nube
+cloud_server_url=URL del servidor
+cloud_pairing_help=Introduzca la dirección del servidor en la nube e inicie el emparejamiento. Se mostrarán un código y un código QR; después confirme este reproductor en la nube escaneando el código QR o introduciendo el código.
+cloud_pairing_start=Iniciar emparejamiento
+cloud_pairing_scan=Escanee el código QR con su teléfono, o abra la dirección de abajo e introduzca el código
+cloud_pairing_code=Código de emparejamiento
+cloud_pairing_valid_until=Válido hasta
+cloud_pairing_waiting=Esperando la confirmación en la nube...
+cloud_pairing_show_on_screen=Mostrar en pantalla
+cloud_pairing_cancel=Cancelar emparejamiento
+cloud_pairing_success=El reproductor se ha emparejado con la nube, la aplicación se está reiniciando
+cloud_pairing_expired=El código de emparejamiento ha caducado o ha sido rechazado, inicie el emparejamiento de nuevo
+cloud_pairing_error=No se puede iniciar el emparejamiento
+cloud_already_connected=Este reproductor ya está conectado a un servidor en la nube, un nuevo emparejamiento reemplazará la conexión
+cloud_connected=Conectado
+cloud_pairing_state=Emparejamiento con la nube
+cloud_pairing_state_pending=Esperando confirmación
+cloud_pairing_state_paired=Emparejado
+cloud_pairing_state_expired=Caducado

@@ -924,6 +924,8 @@ image_zoom_pan=Zoomen und Schwenken von Bildern zulassen
 image_zoom_pan_help=Zoomen und Schwenken von Bildern mit Touch-Gesten auf dem Touchscreen zulassen
 video_stream_buffering=Pufferung des Videostreams (in ms)
 video_stream_buffering_help=Dauer der Netzwerkpufferung in Millisekunden, bevor die Videostream-Wiedergabe gestartet wird. Nur für ExoPlayer.<br><i>Zum Anwenden dieser Änderung ist ein Neuladen erforderlich.</i>
+vlc_settings=VLC-Player-Optionen
+vlc_settings_help=Zusätzliche Optionen für den VLC-Videoplayer, durch Semikolons getrennt (z. B. --avcodec-hw=none;--no-video-title-show). Nur ändern, wenn Sie wissen, was Sie tun.<br><i>Zum Anwenden dieser Änderung ist ein Neuladen erforderlich.</i>
 request_microphone_permission=Mikrofonberechtigung anfordern
 request_microphone_permission_help=Die Mikrofon-/Audioaufzeichnungsberechtigung wird nur zum Anzeigen von Webseiten benötigt, die einen Mikrofonzugriff anfordern.
 watchdog_service_enabled=Watchdog-Dienst aktivieren
@@ -1032,7 +1034,26 @@ snmp_agent_community_help=Sicherheits-Community-String für SNMP.<br><i>Zum Anwe
 screen_power_off=Bildschirm ausschalten
 screen_power=Bildschirmstrom
 not_supported_on_this_device=Auf diesem Gerät nicht unterstützt
-screen_power_off_not_available=Bildschirm ausschalten ist auf diesem Gerät möglicherweise nicht verfügbar. Siehe Einstellungen - <a href="/screen_control">Bildschirmstrom</a> für weitere Details.
+screen_power_off_not_available=Bildschirm ausschalten ist auf diesem Gerät möglicherweise nicht verfügbar. Siehe Einstellungen - <a href="/screen_power">Bildschirmstrom</a> für weitere Details.
 remote_control=Fernbedienung
 screenshot=Screenshot
 control_panel=Control Panel
+connect_to_cloud=Mit der Cloud verbinden
+cloud_server_url=Server-URL
+cloud_pairing_help=Geben Sie die Adresse des Cloud-Servers ein und starten Sie die Kopplung. Ein Code und ein QR-Code werden angezeigt. Bestätigen Sie diesen Player dann in der Cloud, indem Sie den QR-Code scannen oder den Code eingeben.
+cloud_pairing_start=Kopplung starten
+cloud_pairing_scan=Scannen Sie den QR-Code mit Ihrem Telefon oder öffnen Sie die folgende Adresse und geben Sie den Code ein
+cloud_pairing_code=Kopplungscode
+cloud_pairing_valid_until=Gültig bis
+cloud_pairing_waiting=Warten auf Bestätigung in der Cloud...
+cloud_pairing_show_on_screen=Auf dem Bildschirm anzeigen
+cloud_pairing_cancel=Kopplung abbrechen
+cloud_pairing_success=Der Player wurde mit der Cloud gekoppelt, die Anwendung wird neu geladen
+cloud_pairing_expired=Der Kopplungscode ist abgelaufen oder wurde abgelehnt, bitte starten Sie die Kopplung erneut
+cloud_pairing_error=Kopplung kann nicht gestartet werden
+cloud_already_connected=Dieser Player ist bereits mit einem Cloud-Server verbunden, eine erneute Kopplung ersetzt die Verbindung
+cloud_connected=Verbunden
+cloud_pairing_state=Cloud-Kopplung
+cloud_pairing_state_pending=Warten auf Bestätigung
+cloud_pairing_state_paired=Gekoppelt
+cloud_pairing_state_expired=Abgelaufen

@@ -924,6 +924,8 @@ image_zoom_pan=이미지 확대/축소 및 이동 허용
 image_zoom_pan_help=터치스크린에서 터치 제스처로 이미지 확대/축소 및 패닝 허용
 video_stream_buffering=비디오 스트림 버퍼링(ms)
 video_stream_buffering_help=비디오 스트림 재생이 시작되기 전 네트워크 버퍼링 기간(밀리초)입니다. ExoPlayer에만 해당됩니다.<br><i>이 변경 사항을 적용하려면 새로고침이 필요합니다.</i>
+vlc_settings=VLC 플레이어 옵션
+vlc_settings_help=VLC 비디오 플레이어의 추가 옵션으로, 세미콜론으로 구분합니다(예: --avcodec-hw=none;--no-video-title-show). 잘 알고 있는 경우에만 변경하십시오.<br><i>이 변경 사항을 적용하려면 새로고침이 필요합니다.</i>
 request_microphone_permission=마이크 권한 요청
 request_microphone_permission_help=마이크/오디오 녹음 권한은 마이크 액세스를 요청하는 웹페이지를 표시하는 경우에만 필요합니다.
 watchdog_service_enabled=감시 서비스 활성화
@@ -1032,7 +1034,26 @@ snmp_agent_community_help=SNMP용 보안 커뮤니티 문자열입니다.<br><i>
 screen_power_off=화면 끄기
 screen_power=화면 전원
 not_supported_on_this_device=이 장치에서는 지원되지 않습니다
-screen_power_off_not_available=이 장치에서는 화면 끄기 기능을 사용할 수 없을 수 있습니다. 설정 메뉴 - <a href="/screen_control">화면 전원</a>에서 자세한 내용을 확인하세요.
+screen_power_off_not_available=이 장치에서는 화면 끄기 기능을 사용할 수 없을 수 있습니다. 설정 메뉴 - <a href="/screen_power">화면 전원</a>에서 자세한 내용을 확인하세요.
 remote_control=리모컨
 screenshot=스크린샷
 control_panel=Control Panel
+connect_to_cloud=클라우드에 연결
+cloud_server_url=서버 주소
+cloud_pairing_help=클라우드 서버 주소를 입력하고 페어링을 시작하세요. 코드와 QR 코드가 표시되면 QR 코드를 스캔하거나 코드를 입력하여 클라우드에서 이 플레이어를 확인하세요.
+cloud_pairing_start=페어링 시작
+cloud_pairing_scan=휴대폰으로 QR 코드를 스캔하거나 아래 주소를 열고 코드를 입력하세요
+cloud_pairing_code=페어링 코드
+cloud_pairing_valid_until=유효 기간
+cloud_pairing_waiting=클라우드에서 확인을 기다리는 중...
+cloud_pairing_show_on_screen=화면에 표시
+cloud_pairing_cancel=페어링 취소
+cloud_pairing_success=플레이어가 클라우드와 페어링되었습니다. 앱을 다시 로드하는 중입니다
+cloud_pairing_expired=페어링 코드가 만료되었거나 거부되었습니다. 페어링을 다시 시작하세요
+cloud_pairing_error=페어링을 시작할 수 없습니다
+cloud_already_connected=이 플레이어는 이미 클라우드 서버에 연결되어 있습니다. 다시 페어링하면 연결이 대체됩니다
+cloud_connected=연결됨
+cloud_pairing_state=클라우드 페어링
+cloud_pairing_state_pending=확인 대기 중
+cloud_pairing_state_paired=페어링됨
+cloud_pairing_state_expired=만료됨

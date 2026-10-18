@@ -924,6 +924,8 @@ image_zoom_pan=Zezwalaj na powiększanie i przesuwanie obrazów
 image_zoom_pan_help=Zezwalaj na powiększanie i przesuwanie obrazów za pomocą gestów dotykowych na ekranie dotykowym
 video_stream_buffering=Buforowanie strumienia wideo (w ms)
 video_stream_buffering_help=Czas buforowania sieci w milisekundach przed rozpoczęciem odtwarzania strumienia wideo. Tylko dla ExoPlayer.<br><i>Aby zastosować tę zmianę, wymagane jest ponowne załadowanie.</i>
+vlc_settings=Opcje odtwarzacza VLC
+vlc_settings_help=Dodatkowe opcje odtwarzacza wideo VLC, oddzielone średnikami (np. --avcodec-hw=none;--no-video-title-show). Zmieniaj tylko, jeśli wiesz, co robisz.<br><i>Aby zastosować tę zmianę, wymagane jest ponowne załadowanie.</i>
 request_microphone_permission=Poproś o pozwolenie na korzystanie z mikrofonu
 request_microphone_permission_help=Zezwolenie na nagrywanie mikrofonu/dźwięku jest potrzebne tylko w przypadku wyświetlania stron internetowych proszących o dostęp do mikrofonu.
 watchdog_service_enabled=Włącz usługę watchdog
@@ -1032,7 +1034,26 @@ snmp_agent_community_help=Ciąg community zabezpieczeń dla SNMP.<br><i>Aby zast
 screen_power_off=Wyłączenie ekranu
 screen_power=Zasilanie ekranu
 not_supported_on_this_device=Nieobsługiwane na tym urządzeniu
-screen_power_off_not_available=Wyłączenie ekranu może nie być dostępne na tym urządzeniu. Sprawdź menu Ustawienia - <a href="/screen_control">Zasilanie ekranu</a> po więcej informacji.
+screen_power_off_not_available=Wyłączenie ekranu może nie być dostępne na tym urządzeniu. Sprawdź menu Ustawienia - <a href="/screen_power">Zasilanie ekranu</a> po więcej informacji.
 remote_control=Zdalne sterowanie
 screenshot=Zrzut ekranu
 control_panel=Control Panel
+connect_to_cloud=Połącz z chmurą
+cloud_server_url=Adres serwera
+cloud_pairing_help=Wprowadź adres serwera w chmurze i rozpocznij parowanie. Wyświetlony zostanie kod i kod QR, następnie potwierdź ten odtwarzacz w chmurze, skanując kod QR lub wpisując kod.
+cloud_pairing_start=Rozpocznij parowanie
+cloud_pairing_scan=Zeskanuj kod QR telefonem lub otwórz poniższy adres i wpisz kod
+cloud_pairing_code=Kod parowania
+cloud_pairing_valid_until=Ważny do
+cloud_pairing_waiting=Oczekiwanie na potwierdzenie w chmurze...
+cloud_pairing_show_on_screen=Pokaż na ekranie
+cloud_pairing_cancel=Anuluj parowanie
+cloud_pairing_success=Odtwarzacz został sparowany z chmurą, aplikacja jest ponownie uruchamiana
+cloud_pairing_expired=Kod parowania wygasł lub został odrzucony, rozpocznij parowanie ponownie
+cloud_pairing_error=Nie można rozpocząć parowania
+cloud_already_connected=Ten odtwarzacz jest już połączony z serwerem w chmurze, ponowne parowanie zastąpi połączenie
+cloud_connected=Połączono
+cloud_pairing_state=Parowanie z chmurą
+cloud_pairing_state_pending=Oczekiwanie na potwierdzenie
+cloud_pairing_state_paired=Sparowano
+cloud_pairing_state_expired=Wygasło

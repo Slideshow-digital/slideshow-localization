@@ -671,7 +671,7 @@ keep_wifi_on=Keep WiFi on
 keep_wifi_on_help=Tells Android to keep the WiFi always on and in high performance mode. If unchecked, WiFi connection might be lost on some devices after some time, in order to save power.<br><i>Reload is required for applying this change.</i>\t
 mqtt_use_websockets=Use websockets for MQTT
 new_install_message=<p>Thank you for installing SlideShow - Digital Signage System, we hope you will like it.</p><p>You can find documentation for features on <a href="https://slideshow.digital/documentation/" target="_blank">https://slideshow.digital/documentation/</a> and watch tutorials on  <a href="https://www.youtube.com/channel/UCJFSXCItojY4PS76JNr_pdQ" target="_blank">https://www.youtube.com/channel/UCJFSXCItojY4PS76JNr_pdQ</a>.</p><p>If you like SlideShow app, you can support the development by rating the app on <a href="https://play.google.com/store/apps/details?id=sk.mimac.slideshow" target="_blank">Google Play</a> or buy us a <a href="https://ko-fi.com/slideshow" target="_blank">coffee</a>.</p><span style='float:right'>-- The Development team --</span>
-updated_version_message=<p>SlideShow app has been successfully updated to a newer version. There are following changes in this version:</p><ul><li>Added new blocks to Triggers (menu Settings - Triggers)</li><li>Added custom fonts for description text</li></ul><p>You can find documentation for features on <a href="https://slideshow.digital/documentation/" target="_blank">https://slideshow.digital/documentation/</a> and watch tutorials on <a href="https://www.youtube.com/channel/UCJFSXCItojY4PS76JNr_pdQ" target="_blank">https://www.youtube.com/channel/UCJFSXCItojY4PS76JNr_pdQ</a>.</p><p>If you like SlideShow app, you can support the development by rating the app on <a href="https://play.google.com/store/apps/details?id=sk.mimac.slideshow" target="_blank">Google Play</a> or buy us a <a href="https://ko-fi.com/slideshow" target="_blank">coffee</a>.</p><span style='float:right'>-- The Development team --</span>
+updated_version_message=<p>SlideShow app has been successfully updated to a newer version. There are following changes in this version:</p><ul><li>Added new APIs</li><li>Enhanced Google Drive and Dropbox login</li><li>Enhanced screen power off on supported devices</li><li>Small fixes & enhancements\n</li></ul><p>You can find documentation for features on <a href="https://slideshow.digital/documentation/" target="_blank">https://slideshow.digital/documentation/</a> and watch tutorials on <a href="https://www.youtube.com/channel/UCJFSXCItojY4PS76JNr_pdQ" target="_blank">https://www.youtube.com/channel/UCJFSXCItojY4PS76JNr_pdQ</a>.</p><p>If you like SlideShow app, you can support the development by rating the app on <a href="https://play.google.com/store/apps/details?id=sk.mimac.slideshow" target="_blank">Google Play</a> or buy us a <a href="https://ko-fi.com/slideshow" target="_blank">coffee</a>.</p><span style='float:right'>-- The Development team --</span>
 welcome=Welcome
 mqtt_report_data=Report data through MQTT
 mqtt_report_data_help=Automatically send device info through MQTT every 2 minutes.<br><i>Reload is required for applying this change.</i>
@@ -924,6 +924,8 @@ image_zoom_pan=Allow images zoom&pan
 image_zoom_pan_help=Allow zooming and panning images with touch gestures on the touchscreen
 video_stream_buffering=Video stream buffering (in ms)
 video_stream_buffering_help=Duration of network buffering in milliseconds before the video stream playback is started. For ExoPlayer only.<br><i>Reload is required for applying this change.</i>
+vlc_settings=VLC player options
+vlc_settings_help=Additional options for the VLC video player, separated by semicolons (e.g. --avcodec-hw=none;--no-video-title-show). Change only if you know what you are doing.<br><i>Reload is required for applying this change.</i>
 request_microphone_permission=Request microphone permission
 request_microphone_permission_help=Microphone / audio recording permission is needed only for displaying web pages that ask for microphone access.
 watchdog_service_enabled=Enable watchdog service
@@ -1032,7 +1034,26 @@ snmp_agent_community_help=Security community string for SNMP.<br><i>Reload is re
 screen_power_off=Screen power off
 screen_power=Screen power
 not_supported_on_this_device=Not supported on this device
-screen_power_off_not_available=Screen power off might not be available on this device. Please check menu Settings - <a href="/screen_control">Screen power</a> for more details.
+screen_power_off_not_available=Screen power off might not be available on this device. Please check menu Settings - <a href="/screen_power">Screen power</a> for more details.
 remote_control=Remote control
 screenshot=Screenshot
 control_panel=Control Panel
+connect_to_cloud=Connect to cloud
+cloud_server_url=Server URL
+cloud_pairing_help=Enter the address of the cloud server and start pairing. A code and a QR code will be displayed, then confirm this player in the cloud by scanning the QR code or entering the code.
+cloud_pairing_start=Start pairing
+cloud_pairing_scan=Scan the QR code with your phone, or open the address below and enter the code
+cloud_pairing_code=Pairing code
+cloud_pairing_valid_until=Valid until
+cloud_pairing_waiting=Waiting for confirmation in the cloud...
+cloud_pairing_show_on_screen=Show on screen
+cloud_pairing_cancel=Cancel pairing
+cloud_pairing_success=The player was paired with the cloud, the application is reloading
+cloud_pairing_expired=The pairing code expired or was rejected, please start pairing again
+cloud_pairing_error=Can't start pairing
+cloud_already_connected=This player is already connected to a cloud server, pairing again will replace the connection
+cloud_connected=Connected
+cloud_pairing_state=Cloud pairing
+cloud_pairing_state_pending=Waiting for confirmation
+cloud_pairing_state_paired=Paired
+cloud_pairing_state_expired=Expired

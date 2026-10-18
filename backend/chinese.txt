@@ -924,6 +924,8 @@ image_zoom_pan=允许图像缩放和平移
 image_zoom_pan_help=允许使用触摸屏上的触摸手势缩放和平移图像
 video_stream_buffering=视频流缓冲（以毫秒为单位）
 video_stream_buffering_help=在开始播放视频流之前，网络缓冲的持续时间（以毫秒为单位）。仅适用于 ExoPlayer。<br><i>需要重新加载才能应用此更改。</i>
+vlc_settings=VLC 播放器选项
+vlc_settings_help=VLC 视频播放器的附加选项，以分号分隔（例如：--avcodec-hw=none;--no-video-title-show）。仅在您清楚其作用时才更改此设置。<br><i>需要重新加载才能应用此更改。</i>
 request_microphone_permission=请求麦克风权限
 request_microphone_permission_help=仅在显示请求麦克风访问的网页时才需要麦克风/录音权限。
 watchdog_service_enabled=启用看门狗服务
@@ -1032,7 +1034,26 @@ snmp_agent_community_help=SNMP 的安全社区字符串。<br><i>应用此更改
 screen_power_off=关闭屏幕
 screen_power=屏幕电源
 not_supported_on_this_device=此设备不支持
-screen_power_off_not_available=此设备可能不支持关闭屏幕功能。请在设置菜单 - <a href="/screen_control">屏幕电源</a>中查看更多信息。
+screen_power_off_not_available=此设备可能不支持关闭屏幕功能。请在设置菜单 - <a href="/screen_power">屏幕电源</a>中查看更多信息。
 remote_control=遥控器
 screenshot=截图
 control_panel=Control Panel
+connect_to_cloud=连接到云端
+cloud_server_url=服务器地址
+cloud_pairing_help=输入云服务器地址并开始配对。将显示一个配对码和二维码，然后通过扫描二维码或输入配对码在云端确认此播放器。
+cloud_pairing_start=开始配对
+cloud_pairing_scan=用手机扫描二维码，或打开下方地址并输入配对码
+cloud_pairing_code=配对码
+cloud_pairing_valid_until=有效期至
+cloud_pairing_waiting=正在等待云端确认...
+cloud_pairing_show_on_screen=在屏幕上显示
+cloud_pairing_cancel=取消配对
+cloud_pairing_success=播放器已与云端配对，应用正在重新加载
+cloud_pairing_expired=配对码已过期或被拒绝，请重新开始配对
+cloud_pairing_error=无法开始配对
+cloud_already_connected=此播放器已连接到云服务器，重新配对将替换现有连接
+cloud_connected=已连接
+cloud_pairing_state=云配对
+cloud_pairing_state_pending=等待确认
+cloud_pairing_state_paired=已配对
+cloud_pairing_state_expired=已过期

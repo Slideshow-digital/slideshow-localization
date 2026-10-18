@@ -924,6 +924,8 @@ image_zoom_pan=Consenti lo zoom e la panoramica delle immagini
 image_zoom_pan_help=Consenti lo zoom e la panoramica delle immagini con i gesti tattili sul touchscreen
 video_stream_buffering=Buffer del flusso video (in ms)
 video_stream_buffering_help=Durata del buffering di rete in millisecondi prima dell'avvio della riproduzione del flusso video. Solo per ExoPlayer.<br><i>Per applicare questa modifica è necessario ricaricare.</i>
+vlc_settings=Opzioni del lettore VLC
+vlc_settings_help=Opzioni aggiuntive per il lettore video VLC, separate da punto e virgola (ad es. --avcodec-hw=none;--no-video-title-show). Modificare solo se si sa cosa si sta facendo.<br><i>Per applicare questa modifica è necessario ricaricare.</i>
 request_microphone_permission=Richiedi il permesso del microfono
 request_microphone_permission_help=L'autorizzazione al microfono/registrazione audio è necessaria solo per visualizzare le pagine Web che richiedono l'accesso al microfono.
 watchdog_service_enabled=Abilita il servizio watchdog
@@ -1032,7 +1034,26 @@ snmp_agent_community_help=Stringa di sicurezza community per SNMP.<br><i>È nece
 screen_power_off=Spegnimento schermo
 screen_power=Alimentazione schermo
 not_supported_on_this_device=Non supportato su questo dispositivo
-screen_power_off_not_available=Lo spegnimento dello schermo potrebbe non essere disponibile su questo dispositivo. Controlla il menu Impostazioni - <a href="/screen_control">Alimentazione schermo</a> per maggiori dettagli.
+screen_power_off_not_available=Lo spegnimento dello schermo potrebbe non essere disponibile su questo dispositivo. Controlla il menu Impostazioni - <a href="/screen_power">Alimentazione schermo</a> per maggiori dettagli.
 remote_control=Telecomando
 screenshot=Screenshot
 control_panel=Control Panel
+connect_to_cloud=Connetti al cloud
+cloud_server_url=URL del server
+cloud_pairing_help=Inserisci l'indirizzo del server cloud e avvia l'abbinamento. Verranno visualizzati un codice e un codice QR, quindi conferma questo lettore nel cloud scansionando il codice QR o inserendo il codice.
+cloud_pairing_start=Avvia abbinamento
+cloud_pairing_scan=Scansiona il codice QR con il telefono, oppure apri l'indirizzo qui sotto e inserisci il codice
+cloud_pairing_code=Codice di abbinamento
+cloud_pairing_valid_until=Valido fino al
+cloud_pairing_waiting=In attesa di conferma nel cloud...
+cloud_pairing_show_on_screen=Mostra sullo schermo
+cloud_pairing_cancel=Annulla abbinamento
+cloud_pairing_success=Il lettore è stato abbinato al cloud, l'applicazione si sta riavviando
+cloud_pairing_expired=Il codice di abbinamento è scaduto o è stato rifiutato, avvia di nuovo l'abbinamento
+cloud_pairing_error=Impossibile avviare l'abbinamento
+cloud_already_connected=Questo lettore è già connesso a un server cloud, un nuovo abbinamento sostituirà la connessione
+cloud_connected=Connesso
+cloud_pairing_state=Abbinamento cloud
+cloud_pairing_state_pending=In attesa di conferma
+cloud_pairing_state_paired=Abbinato
+cloud_pairing_state_expired=Scaduto

@@ -924,6 +924,8 @@ image_zoom_pan=Dovoli povečavo in pomikanje slik
 image_zoom_pan_help=Omogočite povečavo in premikanje slik s potezami na dotik na zaslonu na dotik
 video_stream_buffering=Medpomnjenje video toka (v ms)
 video_stream_buffering_help=Trajanje omrežnega medpomnjenja v milisekundah pred začetkom predvajanja videotoka. Samo za ExoPlayer.<br><i>Za uporabo te spremembe je potrebno ponovno nalaganje.</i>
+vlc_settings=Možnosti predvajalnika VLC
+vlc_settings_help=Dodatne možnosti za video predvajalnik VLC, ločene s podpičjem (npr. --avcodec-hw=none;--no-video-title-show). Spreminjajte le, če veste, kaj počnete.<br><i>Za uporabo te spremembe je potrebno ponovno nalaganje.</i>
 request_microphone_permission=Zahtevaj dovoljenje za mikrofon
 request_microphone_permission_help=Dovoljenje za mikrofon/avdio snemanje je potrebno samo za prikazovanje spletnih strani, ki zahtevajo dostop do mikrofona.
 watchdog_service_enabled=Omogoči storitev čuvaja
@@ -1032,7 +1034,26 @@ snmp_agent_community_help=Varnostni skupnostni niz za SNMP.<br><i>Za uveljavitev
 screen_power_off=Izklop zaslona
 screen_power=Napajanje zaslona
 not_supported_on_this_device=Ni podprto na tej napravi
-screen_power_off_not_available=Izklop zaslona morda ni na voljo na tej napravi. Preverite meni Nastavitve - <a href="/screen_control">Napajanje zaslona</a> za več podrobnosti.
+screen_power_off_not_available=Izklop zaslona morda ni na voljo na tej napravi. Preverite meni Nastavitve - <a href="/screen_power">Napajanje zaslona</a> za več podrobnosti.
 remote_control=Daljinski upravljalnik
 screenshot=Posnetek zaslona
 control_panel=Control Panel
+connect_to_cloud=Poveži z oblakom
+cloud_server_url=Naslov strežnika
+cloud_pairing_help=Vnesite naslov strežnika v oblaku in začnite seznanjanje. Prikazala se bosta koda in koda QR, nato potrdite ta predvajalnik v oblaku s skeniranjem kode QR ali vnosom kode.
+cloud_pairing_start=Začni seznanjanje
+cloud_pairing_scan=Skenirajte kodo QR s telefonom ali odprite spodnji naslov in vnesite kodo
+cloud_pairing_code=Koda za seznanjanje
+cloud_pairing_valid_until=Velja do
+cloud_pairing_waiting=Čakanje na potrditev v oblaku...
+cloud_pairing_show_on_screen=Prikaži na zaslonu
+cloud_pairing_cancel=Prekliči seznanjanje
+cloud_pairing_success=Predvajalnik je seznanjen z oblakom, aplikacija se ponovno zaganja
+cloud_pairing_expired=Koda za seznanjanje je potekla ali je bila zavrnjena, znova začnite seznanjanje
+cloud_pairing_error=Seznanjanja ni mogoče začeti
+cloud_already_connected=Ta predvajalnik je že povezan s strežnikom v oblaku, ponovno seznanjanje bo zamenjalo povezavo
+cloud_connected=Povezano
+cloud_pairing_state=Seznanjanje z oblakom
+cloud_pairing_state_pending=Čakanje na potrditev
+cloud_pairing_state_paired=Seznanjeno
+cloud_pairing_state_expired=Poteklo

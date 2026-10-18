@@ -924,6 +924,8 @@ image_zoom_pan=Разрешить масштабирование и панора
 image_zoom_pan_help=Разрешить масштабирование и панорамирование изображений с помощью сенсорных жестов на сенсорном экране.
 video_stream_buffering=Буферизация видеопотока (в мс)
 video_stream_buffering_help=Продолжительность сетевой буферизации в миллисекундах до начала воспроизведения видеопотока. Только для ExoPlayer.<br><i>Для применения этого изменения требуется перезагрузка.</i>
+vlc_settings=Параметры плеера VLC
+vlc_settings_help=Дополнительные параметры видеоплеера VLC, разделённые точкой с запятой (например, --avcodec-hw=none;--no-video-title-show). Изменяйте, только если знаете, что делаете.<br><i>Для применения этого изменения требуется перезагрузка.</i>
 request_microphone_permission=Запросить разрешение на использование микрофона
 request_microphone_permission_help=Разрешение на запись микрофона/аудио необходимо только для отображения веб-страниц, запрашивающих доступ к микрофону.
 watchdog_service_enabled=Включить службу наблюдения
@@ -1032,7 +1034,26 @@ snmp_agent_community_help=Строка сообщества безопаснос
 screen_power_off=Выключение экрана
 screen_power=Питание экрана
 not_supported_on_this_device=Не поддерживается на этом устройстве
-screen_power_off_not_available=Выключение экрана может быть недоступно на этом устройстве. Проверьте меню Настройки - <a href="/screen_control">Питание экрана</a> для подробностей.
+screen_power_off_not_available=Выключение экрана может быть недоступно на этом устройстве. Проверьте меню Настройки - <a href="/screen_power">Питание экрана</a> для подробностей.
 remote_control=Пульт дистанционного управления
 screenshot=Снимок экрана
 control_panel=Control Panel
+connect_to_cloud=Подключиться к облаку
+cloud_server_url=Адрес сервера
+cloud_pairing_help=Введите адрес облачного сервера и начните сопряжение. Будут показаны код и QR-код, затем подтвердите этот плеер в облаке, отсканировав QR-код или введя код.
+cloud_pairing_start=Начать сопряжение
+cloud_pairing_scan=Отсканируйте QR-код телефоном или откройте адрес ниже и введите код
+cloud_pairing_code=Код сопряжения
+cloud_pairing_valid_until=Действителен до
+cloud_pairing_waiting=Ожидание подтверждения в облаке...
+cloud_pairing_show_on_screen=Показать на экране
+cloud_pairing_cancel=Отменить сопряжение
+cloud_pairing_success=Плеер сопряжён с облаком, приложение перезапускается
+cloud_pairing_expired=Срок действия кода истёк или он был отклонён, начните сопряжение заново
+cloud_pairing_error=Не удалось начать сопряжение
+cloud_already_connected=Этот плеер уже подключён к облачному серверу, повторное сопряжение заменит подключение
+cloud_connected=Подключено
+cloud_pairing_state=Сопряжение с облаком
+cloud_pairing_state_pending=Ожидание подтверждения
+cloud_pairing_state_paired=Сопряжено
+cloud_pairing_state_expired=Истекло

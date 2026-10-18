@@ -924,6 +924,8 @@ image_zoom_pan=Autoriser le zoom et le panoramique des images
 image_zoom_pan_help=Autoriser le zoom et le panoramique des images avec des gestes tactiles sur l'écran tactile
 video_stream_buffering=Mise en mémoire tampon du flux vidéo (en ms)
 video_stream_buffering_help=Durée de la mise en mémoire tampon du réseau en millisecondes avant le démarrage de la lecture du flux vidéo. Pour ExoPlayer uniquement.<br><i>Un rechargement est requis pour appliquer cette modification.</i>
+vlc_settings=Options du lecteur VLC
+vlc_settings_help=Options supplémentaires pour le lecteur vidéo VLC, séparées par des points-virgules (par ex. --avcodec-hw=none;--no-video-title-show). À modifier uniquement si vous savez ce que vous faites.<br><i>Un rechargement est requis pour appliquer cette modification.</i>
 request_microphone_permission=Demander l'autorisation du microphone
 request_microphone_permission_help=L'autorisation d'enregistrement du microphone/audio est nécessaire uniquement pour afficher les pages Web qui demandent l'accès au microphone.
 watchdog_service_enabled=Activer le service de surveillance
@@ -1032,7 +1034,26 @@ snmp_agent_community_help=Chaîne de communauté de sécurité pour SNMP.<br><i>
 screen_power_off=Éteindre l’écran
 screen_power=Alimentation de l’écran
 not_supported_on_this_device=Non pris en charge sur cet appareil
-screen_power_off_not_available=L’extinction de l’écran peut ne pas être disponible sur cet appareil. Consultez le menu Paramètres - <a href="/screen_control">Alimentation de l’écran</a> pour plus de détails.
+screen_power_off_not_available=L’extinction de l’écran peut ne pas être disponible sur cet appareil. Consultez le menu Paramètres - <a href="/screen_power">Alimentation de l’écran</a> pour plus de détails.
 remote_control=Télécommande
 screenshot=Capture d’écran
 control_panel=Control Panel
+connect_to_cloud=Se connecter au cloud
+cloud_server_url=URL du serveur
+cloud_pairing_help=Saisissez l'adresse du serveur cloud et lancez l'appairage. Un code et un QR code s'afficheront, puis confirmez ce lecteur dans le cloud en scannant le QR code ou en saisissant le code.
+cloud_pairing_start=Lancer l'appairage
+cloud_pairing_scan=Scannez le QR code avec votre téléphone, ou ouvrez l'adresse ci-dessous et saisissez le code
+cloud_pairing_code=Code d'appairage
+cloud_pairing_valid_until=Valable jusqu'au
+cloud_pairing_waiting=En attente de confirmation dans le cloud...
+cloud_pairing_show_on_screen=Afficher à l'écran
+cloud_pairing_cancel=Annuler l'appairage
+cloud_pairing_success=Le lecteur a été appairé avec le cloud, l'application redémarre
+cloud_pairing_expired=Le code d'appairage a expiré ou a été refusé, veuillez relancer l'appairage
+cloud_pairing_error=Impossible de lancer l'appairage
+cloud_already_connected=Ce lecteur est déjà connecté à un serveur cloud, un nouvel appairage remplacera la connexion
+cloud_connected=Connecté
+cloud_pairing_state=Appairage cloud
+cloud_pairing_state_pending=En attente de confirmation
+cloud_pairing_state_paired=Appairé
+cloud_pairing_state_expired=Expiré

@@ -924,6 +924,8 @@ image_zoom_pan=Zoomen en pannen van afbeeldingen toestaan
 image_zoom_pan_help=Maak zoomen en pannen van afbeeldingen mogelijk met behulp van aanraakgebaren op het touchscreen
 video_stream_buffering=Buffering van de videostream (in ms)
 video_stream_buffering_help=Duur van netwerkbuffering in milliseconden voordat het afspelen van de videostream begint. Alleen ExoPlayer.<br><i>Herladen is vereist om deze wijziging toe te passen.</i>
+vlc_settings=VLC-speleropties
+vlc_settings_help=Extra opties voor de VLC-videospeler, gescheiden door puntkomma's (bijv. --avcodec-hw=none;--no-video-title-show). Wijzig dit alleen als u weet wat u doet.<br><i>Herladen is vereist om deze wijziging toe te passen.</i>
 request_microphone_permission=Vraag microfoontoestemming aan
 request_microphone_permission_help=Toestemming voor microfoon-/audio-opnamen is alleen nodig om webpagina's te bekijken waarvoor microfoontoegang nodig is.
 watchdog_service_enabled=Watchdog-service inschakelen
@@ -1032,7 +1034,26 @@ snmp_agent_community_help=Beveiligings-communitystring voor SNMP.<br><i>Herstart
 screen_power_off=Scherm uitschakelen
 screen_power=Schermvoeding
 not_supported_on_this_device=Niet ondersteund op dit apparaat
-screen_power_off_not_available=Scherm uitschakelen is mogelijk niet beschikbaar op dit apparaat. Zie menu Instellingen - <a href="/screen_control">Schermvoeding</a> voor meer informatie.
+screen_power_off_not_available=Scherm uitschakelen is mogelijk niet beschikbaar op dit apparaat. Zie menu Instellingen - <a href="/screen_power">Schermvoeding</a> voor meer informatie.
 remote_control=Afstandsbediening
 screenshot=Schermafbeelding
 control_panel=Control Panel
+connect_to_cloud=Verbinden met cloud
+cloud_server_url=Server-URL
+cloud_pairing_help=Voer het adres van de cloudserver in en start het koppelen. Er worden een code en een QR-code weergegeven; bevestig deze speler vervolgens in de cloud door de QR-code te scannen of de code in te voeren.
+cloud_pairing_start=Koppelen starten
+cloud_pairing_scan=Scan de QR-code met uw telefoon, of open het onderstaande adres en voer de code in
+cloud_pairing_code=Koppelcode
+cloud_pairing_valid_until=Geldig tot
+cloud_pairing_waiting=Wachten op bevestiging in de cloud...
+cloud_pairing_show_on_screen=Op scherm weergeven
+cloud_pairing_cancel=Koppelen annuleren
+cloud_pairing_success=De speler is gekoppeld met de cloud, de applicatie wordt opnieuw geladen
+cloud_pairing_expired=De koppelcode is verlopen of geweigerd, start het koppelen opnieuw
+cloud_pairing_error=Kan koppelen niet starten
+cloud_already_connected=Deze speler is al verbonden met een cloudserver, opnieuw koppelen vervangt de verbinding
+cloud_connected=Verbonden
+cloud_pairing_state=Cloudkoppeling
+cloud_pairing_state_pending=Wachten op bevestiging
+cloud_pairing_state_paired=Gekoppeld
+cloud_pairing_state_expired=Verlopen

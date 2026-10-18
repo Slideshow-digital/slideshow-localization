@@ -924,6 +924,8 @@ image_zoom_pan=Dopusti zumiranje i pomicanje slika
 image_zoom_pan_help=Omogućite zumiranje i pomicanje slika pokretima dodira na zaslonu osjetljivom na dodir
 video_stream_buffering=Spremanje videostreama u međuspremnik (u ms)
 video_stream_buffering_help=Trajanje mrežnog međuspremnika u milisekundama prije početka reprodukcije video streama. Samo za ExoPlayer.<br><i>Potrebno je ponovno učitavanje za primjenu ove promjene.</i>
+vlc_settings=Opcije VLC playera
+vlc_settings_help=Dodatne opcije za VLC video player, odvojene točkom sa zarezom (npr. --avcodec-hw=none;--no-video-title-show). Mijenjajte samo ako znate što radite.<br><i>Potrebno je ponovno učitavanje za primjenu ove promjene.</i>
 request_microphone_permission=Zatraži dopuštenje za mikrofon
 request_microphone_permission_help=Dopuštenje za mikrofon/snimanje zvuka potrebno je samo za prikazivanje web stranica koje traže pristup mikrofonu.
 watchdog_service_enabled=Omogući uslugu čuvara
@@ -1032,7 +1034,26 @@ snmp_agent_community_help=Sigurnosni community string za SNMP.<br><i>Za primjenu
 screen_power_off=Isključi zaslon
 screen_power=Napajanje zaslona
 not_supported_on_this_device=Nije podržano na ovom uređaju
-screen_power_off_not_available=Isključivanje zaslona možda nije dostupno na ovom uređaju. Provjerite izbornik Postavke - <a href="/screen_control">Napajanje zaslona</a> za više detalja.
+screen_power_off_not_available=Isključivanje zaslona možda nije dostupno na ovom uređaju. Provjerite izbornik Postavke - <a href="/screen_power">Napajanje zaslona</a> za više detalja.
 remote_control=Daljinski upravljač
 screenshot=Snimka zaslona
 control_panel=Control Panel
+connect_to_cloud=Poveži s oblakom
+cloud_server_url=Adresa poslužitelja
+cloud_pairing_help=Unesite adresu poslužitelja u oblaku i pokrenite uparivanje. Prikazat će se kod i QR kod, zatim potvrdite ovaj player u oblaku skeniranjem QR koda ili unosom koda.
+cloud_pairing_start=Pokreni uparivanje
+cloud_pairing_scan=Skenirajte QR kod telefonom ili otvorite adresu ispod i unesite kod
+cloud_pairing_code=Kod za uparivanje
+cloud_pairing_valid_until=Vrijedi do
+cloud_pairing_waiting=Čeka se potvrda u oblaku...
+cloud_pairing_show_on_screen=Prikaži na zaslonu
+cloud_pairing_cancel=Otkaži uparivanje
+cloud_pairing_success=Player je uparen s oblakom, aplikacija se ponovno pokreće
+cloud_pairing_expired=Kod za uparivanje je istekao ili je odbijen, ponovno pokrenite uparivanje
+cloud_pairing_error=Nije moguće pokrenuti uparivanje
+cloud_already_connected=Ovaj player je već povezan s poslužiteljem u oblaku, ponovno uparivanje zamijenit će vezu
+cloud_connected=Povezano
+cloud_pairing_state=Uparivanje s oblakom
+cloud_pairing_state_pending=Čeka se potvrda
+cloud_pairing_state_paired=Upareno
+cloud_pairing_state_expired=Isteklo

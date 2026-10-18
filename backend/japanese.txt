@@ -924,6 +924,8 @@ image_zoom_pan=画像のズームとパンを許可
 image_zoom_pan_help=タッチスクリーンのタッチジェスチャで画像のズームとパンを許可
 video_stream_buffering=ビデオ ストリーム バッファリング (ミリ秒単位)
 video_stream_buffering_help=ビデオ ストリームの再生が開始されるまでのネットワーク バッファリングの期間 (ミリ秒単位)。 ExoPlayer のみ。<br><i>この変更を適用するにはリロードが必要です。</i>
+vlc_settings=VLCプレーヤーのオプション
+vlc_settings_help=VLCビデオプレーヤーの追加オプション（セミコロン区切り、例：--avcodec-hw=none;--no-video-title-show）。内容を理解している場合にのみ変更してください。<br><i>この変更を適用するにはリロードが必要です。</i>
 request_microphone_permission=マイクの許可をリクエスト
 request_microphone_permission_help=マイク/音声録音の許可は、マイクのアクセスを要求する Web ページを表示する場合にのみ必要です。
 watchdog_service_enabled=ウォッチドッグ サービスを有効にする
@@ -1032,7 +1034,26 @@ snmp_agent_community_help=SNMPのセキュリティコミュニティ文字列�
 screen_power_off=画面をオフ
 screen_power=画面電源
 not_supported_on_this_device=このデバイスではサポートされていません
-screen_power_off_not_available=このデバイスでは画面の電源オフが利用できない場合があります。設定メニュー - <a href="/screen_control">画面電源</a>で詳細をご確認ください。
+screen_power_off_not_available=このデバイスでは画面の電源オフが利用できない場合があります。設定メニュー - <a href="/screen_power">画面電源</a>で詳細をご確認ください。
 remote_control=リモコン
 screenshot=スクリーンショット
 control_panel=Control Panel
+connect_to_cloud=クラウドに接続
+cloud_server_url=サーバーURL
+cloud_pairing_help=クラウドサーバーのアドレスを入力してペアリングを開始します。コードとQRコードが表示されるので、QRコードをスキャンするかコードを入力して、クラウドでこのプレーヤーを確認してください。
+cloud_pairing_start=ペアリングを開始
+cloud_pairing_scan=スマートフォンでQRコードをスキャンするか、下のアドレスを開いてコードを入力してください
+cloud_pairing_code=ペアリングコード
+cloud_pairing_valid_until=有効期限
+cloud_pairing_waiting=クラウドでの確認を待っています...
+cloud_pairing_show_on_screen=画面に表示
+cloud_pairing_cancel=ペアリングをキャンセル
+cloud_pairing_success=プレーヤーがクラウドとペアリングされました。アプリを再読み込みしています
+cloud_pairing_expired=ペアリングコードの有効期限が切れたか拒否されました。もう一度ペアリングを開始してください
+cloud_pairing_error=ペアリングを開始できません
+cloud_already_connected=このプレーヤーはすでにクラウドサーバーに接続されています。再度ペアリングすると接続が置き換えられます
+cloud_connected=接続済み
+cloud_pairing_state=クラウドペアリング
+cloud_pairing_state_pending=確認待ち
+cloud_pairing_state_paired=ペアリング済み
+cloud_pairing_state_expired=期限切れ
