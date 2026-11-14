@@ -671,7 +671,7 @@ keep_wifi_on=Keep WiFi on
 keep_wifi_on_help=Tells Android to keep the WiFi always on and in high performance mode. If unchecked, WiFi connection might be lost on some devices after some time, in order to save power.<br><i>Reload is required for applying this change.</i>\t
 mqtt_use_websockets=Use websockets for MQTT
 new_install_message=<p>Thank you for installing SlideShow - Digital Signage System, we hope you will like it.</p><p>You can find documentation for features on <a href="https://slideshow.digital/documentation/" target="_blank">https://slideshow.digital/documentation/</a> and watch tutorials on  <a href="https://www.youtube.com/channel/UCJFSXCItojY4PS76JNr_pdQ" target="_blank">https://www.youtube.com/channel/UCJFSXCItojY4PS76JNr_pdQ</a>.</p><p>If you like SlideShow app, you can support the development by rating the app on <a href="https://play.google.com/store/apps/details?id=sk.mimac.slideshow" target="_blank">Google Play</a> or buy us a <a href="https://ko-fi.com/slideshow" target="_blank">coffee</a>.</p><span style='float:right'>-- The Development team --</span>
-updated_version_message=<p>SlideShow app has been successfully updated to a newer version. There are following changes in this version:</p><ul><li>Added new APIs</li><li>Enhanced Google Drive and Dropbox login</li><li>Enhanced screen power off on supported devices</li><li>Small fixes & enhancements\n</li></ul><p>You can find documentation for features on <a href="https://slideshow.digital/documentation/" target="_blank">https://slideshow.digital/documentation/</a> and watch tutorials on <a href="https://www.youtube.com/channel/UCJFSXCItojY4PS76JNr_pdQ" target="_blank">https://www.youtube.com/channel/UCJFSXCItojY4PS76JNr_pdQ</a>.</p><p>If you like SlideShow app, you can support the development by rating the app on <a href="https://play.google.com/store/apps/details?id=sk.mimac.slideshow" target="_blank">Google Play</a> or buy us a <a href="https://ko-fi.com/slideshow" target="_blank">coffee</a>.</p><span style='float:right'>-- The Development team --</span>
+updated_version_message=<p>SlideShow app has been successfully updated to a newer version. There are following changes in this version:</p><ul><li>Enhanced shell console</li><li>New error page for websites when loading fails</li><li>Added Cloud connection to the on-screen menu</li><li>Performance optimizations</li><li>Small fixes & enhancements\r\n</li></ul><p>You can find documentation for features on <a href="https://slideshow.digital/documentation/" target="_blank">https://slideshow.digital/documentation/</a> and watch tutorials on <a href="https://www.youtube.com/channel/UCJFSXCItojY4PS76JNr_pdQ" target="_blank">https://www.youtube.com/channel/UCJFSXCItojY4PS76JNr_pdQ</a>.</p><p>If you like SlideShow app, you can support the development by rating the app on <a href="https://play.google.com/store/apps/details?id=sk.mimac.slideshow" target="_blank">Google Play</a> or buy us a <a href="https://ko-fi.com/slideshow" target="_blank">coffee</a>.</p><span style='float:right'>-- The Development team --</span>
 welcome=Welcome
 mqtt_report_data=Report data through MQTT
 mqtt_report_data_help=Automatically send device info through MQTT every 2 minutes.<br><i>Reload is required for applying this change.</i>
@@ -679,6 +679,8 @@ device_token=MQTT topic name
 device_token_help=If not entered, MAC address of the device will be used (if available).<br><i>Reload is required for applying this change.</i>
 mqtt_report_statistics=Report playback statistics
 mqtt_report_statistics_help=Automatically report display statistics of media files every two minutes.<br><i>Reload is required for applying this change.</i>
+mqtt_report_errors=Report error logs
+mqtt_report_errors_help=Automatically send error logs to the management server for analysis. This setting is turned on by the management server.
 license_key_enter=Enter license key
 free_trial=Free trial
 licence_key_how_to_get=Please contact support to get the license key
@@ -933,7 +935,11 @@ watchdog_service_enabled_help=Enable background watchdog service, which will sta
 allow_reset_password=Allow reset password
 allow_reset_password_help=Allow resetting the admin password through the web interface. Resetting requires direct access to this Android device.
 reset_admin_password=Reset admin password
-reset_code_invalid=The code is invalid, expired, or the file with the code wasn't deleted manually
+reset_code_invalid=The code is incorrect. Each code can be used only once, please start from the beginning and request a new code.
+reset_code_not_found=No valid reset code exists. Please start from the beginning and request a new code.
+reset_code_file_not_deleted=The file "%s" with the code still exists. Delete it manually on the Android device and submit the code again.
+reset_code_expired=The code has expired (it is valid for 5 minutes). Please start from the beginning and request a new code.
+reset_code_page_outdated=This page is outdated, a newer code was requested in the meantime. Please start from the beginning and request a new code.
 password_was_reset=The password was successfully reset. Please note the new credentials below and log in. You can change the password after logging in, through menu the Settings - Password change.
 back_to_login=Back to login
 enter_reset_code=Enter reset code
@@ -1057,3 +1063,5 @@ cloud_pairing_state=Cloud pairing
 cloud_pairing_state_pending=Waiting for confirmation
 cloud_pairing_state_paired=Paired
 cloud_pairing_state_expired=Expired
+exit_question=Do you want to exit the app?
+webview_offline_text=This online content is currently unavailable
